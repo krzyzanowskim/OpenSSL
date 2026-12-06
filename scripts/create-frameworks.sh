@@ -247,6 +247,7 @@ xcrun codesign --timestamp -s "${IDENTITY}" "${BASE_PWD}/Frameworks/${FWNAME}.xc
 
 # Zip archive
 pushd "${BASE_PWD}/Frameworks"
+rm -f "./${FWNAME}.xcframework.zip"
 zip --symlinks -r "./${FWNAME}.xcframework.zip" "./${FWNAME}.xcframework"
 popd
 
