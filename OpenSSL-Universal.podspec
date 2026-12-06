@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name         = "OpenSSL-Universal"
-  s.version      = "3.6.5000" # 3.6.5
+  s.version      = "4.1.1000" # 4.1.1
   s.summary      = "OpenSSL for iOS, macOS, tvOS, visionOS, watchOS"
   s.description  = "OpenSSL is an SSL/TLS and Crypto toolkit. Deprecated in macOS and gone in iOS, this spec gives your project non-deprecated OpenSSL support. Supports macOS, iOS, tvOS, visionOS, watchOS including Simulator (armv7s, arm64, x86_64)."
   s.homepage     = "https://github.com/krzyzanowskim/OpenSSL"
@@ -26,10 +26,10 @@ Pod::Spec.new do |s|
 
   s.requires_arc = true
   s.cocoapods_version = '>= 1.9'
-  s.ios.deployment_target = "12.0"
-  s.osx.deployment_target = "10.15"
-  s.tvos.deployment_target = "12.0"
+  s.ios.deployment_target = "15.0"
+  s.osx.deployment_target = "12.0"
+  s.tvos.deployment_target = "15.0"
   s.visionos.deployment_target = "1.0"
-  s.watchos.deployment_target = "8.0"
+  s.watchos.deployment_target = "9.0"
   s.vendored_frameworks = "OpenSSL.xcframework"
 end

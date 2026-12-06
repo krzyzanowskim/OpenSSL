@@ -350,7 +350,6 @@ build_watchos() {
 
    build "arm64" "watchOS" ${TMP_BUILD_DIR} "watchos"
    build "arm64_32" "watchOS" ${TMP_BUILD_DIR} "watchos"
-   build "armv7k" "watchOS" ${TMP_BUILD_DIR} "watchos"
 
    # Copy headers
    ditto "${TMP_BUILD_DIR}/${OPENSSL_VERSION}-watchOS-arm64/include/openssl" "${SCRIPT_DIR}/../watchos/include/${FWNAME}"

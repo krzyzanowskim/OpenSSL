@@ -62,6 +62,7 @@
 #include <OpenSSL/ecdh.h>
 #include <OpenSSL/ecdsa.h>
 #include <OpenSSL/ecerr.h>
+#include <OpenSSL/ech.h>
 #include <OpenSSL/encoder.h>
 #include <OpenSSL/encodererr.h>
 #include <OpenSSL/engine.h>
@@ -106,6 +107,7 @@
 #include <OpenSSL/pkcs12err.h>
 #include <OpenSSL/pkcs7.h>
 #include <OpenSSL/pkcs7err.h>
+#include <OpenSSL/posix_time.h>
 #include <OpenSSL/prov_ssl.h>
 #include <OpenSSL/proverr.h>
 #include <OpenSSL/provider.h>

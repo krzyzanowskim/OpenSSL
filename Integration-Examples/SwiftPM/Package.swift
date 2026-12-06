@@ -4,7 +4,7 @@ import PackageDescription
 let package = Package(
     name: "OpenSSL-test",
     platforms: [
-        .macOS(.v10_15)
+        .macOS(.v12)
     ],
     dependencies: [
         // .package(url: "https://github.com/krzyzanowskim/OpenSSL.git", .branch("main")),
